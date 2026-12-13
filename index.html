@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Diego Neres Miotta | Desenvolvedor Full Stack e DevOps</title>
+    <meta name="description" content="Portfólio de Diego Neres Miotta, desenvolvedor Full Stack em Arapongas, Paraná. Projetos web, mobile e SaaS com React, NestJS e TypeScript." />
+    <meta name="author" content="Diego Neres Miotta" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta name="theme-color" content="#171121" data-dark="#171121" data-light="#f8f3ff" />
+    <script>
+      try {
+        if (localStorage.getItem("portfolio-theme") === "light") {
+          document.documentElement.dataset.theme = "light";
+          const themeColor = document.querySelector('meta[name="theme-color"]');
+          themeColor.content = themeColor.dataset.light;
+        }
+      } catch {
+        // Keep the default theme when storage is unavailable.
+      }
+    </script>
+    <link rel="canonical" href="https://diegoneresdev.com.br/" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=2" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Diego Neres Miotta" />
+    <meta property="og:title" content="Diego Neres Miotta | Desenvolvedor Full Stack e DevOps" />
+    <meta property="og:description" content="Projetos web, mobile e SaaS, trajetória profissional e formas de contato." />
+    <meta property="og:url" content="https://diegoneresdev.com.br/" />
+    <meta property="og:image" content="https://diegoneresdev.com.br/portfolio-social.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Diego Neres Miotta, Desenvolvedor Full Stack e DevOps" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "ProfilePage",
+        "url": "https://diegoneresdev.com.br/",
+        "inLanguage": "pt-BR",
+        "mainEntity": {
+          "@type": "Person",
+          "name": "Diego Neres Miotta",
+          "jobTitle": "Desenvolvedor Full Stack",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Arapongas",
+            "addressRegion": "PR",
+            "addressCountry": "BR"
+          },
+          "email": "mailto:miottadiego@gmail.com",
+          "sameAs": [
+            "https://github.com/DiegoNeres99",
+            "https://www.linkedin.com/in/diego-neres-miotta-285906184/"
+          ]
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
