@@ -166,6 +166,16 @@ main:focus { outline: 0; }
 .button-outline { color: var(--ink); background: var(--control); border-color: var(--control-border); }
 .button-outline:hover { background: var(--surface-hover); border-color: var(--border-hover); }
 .header-resume { color: var(--accent); }
+.resume-disabled,
+.resume-disabled:hover {
+  color: var(--muted);
+  background: var(--control);
+  border-color: var(--control-border);
+  box-shadow: none;
+  opacity: .62;
+  cursor: not-allowed;
+  transform: none;
+}
 
 .hero {
   position: relative;

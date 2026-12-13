@@ -1,6 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import { FiDownload, FiMenu, FiMoon, FiSun, FiX } from "react-icons/fi";
-import { profile } from "../data/portfolioData";
+import { FiMenu, FiMoon, FiSlash, FiSun, FiX } from "react-icons/fi";
 
 const links = [
   { id: "home", label: "Início" },
@@ -105,9 +104,15 @@ export default function Navbar() {
           <button className="icon-button theme-toggle" type="button" aria-label={themeLabel} title={themeLabel} onClick={toggleTheme}>
             {theme === "dark" ? <FiSun aria-hidden="true" /> : <FiMoon aria-hidden="true" />}
           </button>
-          <a className="button button-small button-outline header-resume" href={profile.resume} download aria-label="Baixar CV" title="Baixar CV">
-            <FiDownload aria-hidden="true" /> <span>Baixar CV</span>
-          </a>
+          <button
+            className="button button-small button-outline header-resume resume-disabled"
+            type="button"
+            disabled
+            aria-label="Download do CV indisponível"
+            title="CV indisponível"
+          >
+            <FiSlash aria-hidden="true" /> <span>Baixar CV</span>
+          </button>
         </div>
       </div>
     </header>

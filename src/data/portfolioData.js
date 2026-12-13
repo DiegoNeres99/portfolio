@@ -4,8 +4,6 @@ export const profile = {
   email: "miottadiego@gmail.com",
   github: "https://github.com/DiegoNeres99",
   linkedin: "https://www.linkedin.com/in/diego-neres-miotta-285906184/",
-  whatsapp: "https://wa.me/5543984098118",
-  resume: `${import.meta.env.BASE_URL}curriculo-diego-neres-miotta.pdf`,
 };
 
 export const projects = [

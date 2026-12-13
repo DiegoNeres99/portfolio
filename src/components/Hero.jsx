@@ -1,5 +1,5 @@
 import { FaGithub, FaLinkedinIn } from "react-icons/fa";
-import { FiArrowDown, FiArrowDownRight, FiArrowUpRight, FiCreditCard, FiDownload, FiLayers, FiMail, FiMapPin, FiServer } from "react-icons/fi";
+import { FiArrowDown, FiArrowDownRight, FiArrowUpRight, FiCreditCard, FiLayers, FiMail, FiMapPin, FiServer, FiSlash } from "react-icons/fi";
 import { experience, profile } from "../data/portfolioData";
 import TechnologyLogo from "./TechnologyLogo";
 
@@ -22,9 +22,15 @@ export default function Hero() {
             <a className="button button-primary" href="#projetos">
               Ver projetos <FiArrowDownRight aria-hidden="true" />
             </a>
-            <a className="button button-outline" href={profile.resume} download>
-              <FiDownload aria-hidden="true" /> Baixar currículo
-            </a>
+            <button
+              className="button button-outline resume-disabled"
+              type="button"
+              disabled
+              aria-label="Download do currículo indisponível"
+              title="Currículo indisponível"
+            >
+              <FiSlash aria-hidden="true" /> Baixar currículo
+            </button>
           </div>
 
           <div className="hero-meta">

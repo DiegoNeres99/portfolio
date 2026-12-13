@@ -1,4 +1,4 @@
-import { FaGithub, FaLinkedinIn, FaWhatsapp } from "react-icons/fa";
+import { FaGithub, FaLinkedinIn } from "react-icons/fa";
 import { FiArrowUpRight, FiMail, FiMapPin } from "react-icons/fi";
 import { profile } from "../data/portfolioData";
 
@@ -16,7 +16,6 @@ export default function Contact() {
             <FiMail aria-hidden="true" /> {profile.email} <FiArrowUpRight aria-hidden="true" />
           </a>
           <div className="contact-social">
-            <a href={profile.whatsapp}><FaWhatsapp aria-hidden="true" /> WhatsApp</a>
             <a href={profile.linkedin}><FaLinkedinIn aria-hidden="true" /> LinkedIn</a>
             <a href={profile.github}><FaGithub aria-hidden="true" /> GitHub</a>
           </div>
